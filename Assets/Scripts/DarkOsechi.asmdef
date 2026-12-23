@@ -1,0 +1,28 @@
+{
+    "name": "DarkOsechi",
+    "rootNamespace": "DarkOsechi",
+    "references": [
+        "DarkOsechi.Core",
+        "Unity.Netcode.Runtime",
+        "Unity.Networking.Transport",
+        "Unity.Collections",
+        "Unity.Services.Core",
+        "Unity.Services.Authentication",
+        "Unity.Services.Multiplayer"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.services.multiplayer",
+            "expression": "1.0.0",
+            "define": "DARKOSECHI_UGS_MULTIPLAYER"
+        }
+    ],
+    "noEngineReferences": false
+}

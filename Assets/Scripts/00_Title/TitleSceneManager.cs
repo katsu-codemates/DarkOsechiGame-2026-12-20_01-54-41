@@ -1,11 +1,12 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class TitleSceneManager : MonoBehaviour
 {
     public void OnStartButtonClicked()
     {
-        SceneManager.LoadScene("01_Game");
+        // マルチプレイのロビー（部屋を作る/参加する）を開く。
+        // ゲームシーンへの移動はホストが「ゲーム開始」したときに全員そろって行う。
+        DarkOsechi.DebugUI.LobbyDebugUI.Open();
     }
 
     public void OnQuitButtonClicked()
