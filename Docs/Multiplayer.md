@@ -52,7 +52,7 @@ Multiplayer Services パッケージを外した場合は `DARKOSECHI_UGS_MULTIP
 
 ### Multiplayer Play Mode を使う（おすすめ）
 
-1. Package Manager で **Multiplayer Play Mode**（`com.unity.multiplayer.playmode`）を追加
+1. **Multiplayer Play Mode**（`com.unity.multiplayer.playmode` 2.0.2）は `Packages/manifest.json` に入れてあるので、開くだけで導入される
 2. Window > Multiplayer > Multiplayer Play Mode で Player 2〜4 を有効にする
 3. Play → メインエディタで「直接接続」→「部屋を作る」、他のプレイヤーで「直接接続」→ IP `127.0.0.1` で「参加」
 4. 3 人未満で試すときは、ホストの「テスト用：人数が足りなくても開始できる」にチェック
